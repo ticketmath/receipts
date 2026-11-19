@@ -1,6 +1,6 @@
 # #016 · The Las Vegas resort fee: how much of a night on the Strip is the room, and how much is the fee?
 
-**Video:** coming soon
+**Video:** https://youtu.be/dSWQtVOwpEA
 
 ## The answer
 
