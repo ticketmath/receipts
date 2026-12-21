@@ -1,6 +1,6 @@
 # #017 · Why nobody can stay at the Roosevelt Hotel anymore
 
-**Video:** coming soon
+**Video:** https://youtu.be/22lhtIBgmf4
 
 The Roosevelt Hotel opened in 1924 a block from Grand Central in New York. It closed to paying guests on
 December 18, 2020, was the city's arrival center for asylum seekers from 2023 to 2025, and has been empty since
